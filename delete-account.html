@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supprimer mon compte — Bodycount</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #374151;
+      background: #fff;
+      line-height: 1.7;
+      padding: 2rem 1.25rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.75rem; color: #111827; margin-bottom: 0.25rem; }
+    .subtitle { color: #6b7280; font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; font-weight: 700; color: #111827; margin: 1.75rem 0 0.4rem; }
+    p { margin-bottom: 0.75rem; }
+    a { color: #111827; }
+    ol, ul { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+    li { margin-bottom: 0.3rem; }
+    .lang-switch { display: flex; gap: 0.75rem; margin-bottom: 2rem; }
+    .lang-switch a {
+      font-size: 0.85rem;
+      padding: 0.3rem 0.9rem;
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #374151;
+    }
+    .lang-switch a.active { background: #111827; color: #fff; border-color: #111827; }
+    section[lang] { display: none; }
+    section[lang].visible { display: block; }
+    .callout {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 0.5rem;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+    hr { border: none; border-top: 1px solid #f3f4f6; margin: 2rem 0; }
+  </style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <a href="#" class="active" onclick="switchLang('fr', this); return false;">Français</a>
+  <a href="#" onclick="switchLang('en', this); return false;">English</a>
+</div>
+
+<!-- ══════════════ FRANÇAIS ══════════════ -->
+<section lang="fr" class="visible">
+  <h1>Supprimer mon compte</h1>
+  <p class="subtitle">Application Bodycount — Adrien Clamadieu</p>
+
+  <div class="callout">
+    <p>La suppression de votre compte Bodycount est <strong>immédiate et irréversible</strong>. Toutes vos données sont effacées en cascade dès la confirmation.</p>
+  </div>
+
+  <h2>Comment supprimer votre compte depuis l'application</h2>
+  <ol>
+    <li>Ouvrez l'application <strong>Bodycount</strong></li>
+    <li>Accédez aux <strong>Paramètres</strong> (icône en bas à droite)</li>
+    <li>Appuyez sur <strong>« Supprimer mon compte »</strong></li>
+    <li>Confirmez la suppression dans la fenêtre de confirmation</li>
+  </ol>
+  <p>La suppression est effective immédiatement. Vous serez déconnecté et toutes vos données seront effacées.</p>
+
+  <h2>Données supprimées</h2>
+  <p>La suppression du compte entraîne l'effacement immédiat et définitif de :</p>
+  <ul>
+    <li>Votre adresse e-mail et votre pseudo</li>
+    <li>L'intégralité de votre historique de rencontres (prénoms, dates, descriptions, notes, tailles)</li>
+    <li>Vos relations d'amitié et accès partagés</li>
+    <li>Votre token de notification push</li>
+    <li>Toutes vos préférences et paramètres</li>
+  </ul>
+  <p>Aucune donnée personnelle n'est conservée après la suppression du compte.</p>
+
+  <h2>Données non supprimées</h2>
+  <p>Aucune donnée personnelle identifiable n'est conservée. Les journaux techniques anonymisés (sans contenu d'entrée) peuvent être conservés par l'hébergeur (Supabase) selon leur politique de rétention, sans lien avec votre identité.</p>
+
+  <h2>Durée de traitement</h2>
+  <p>La suppression est instantanée depuis l'application. Il n'y a pas de délai de traitement ni de période de grâce.</p>
+
+  <h2>Vous ne pouvez pas accéder à l'application ?</h2>
+  <p>Si vous n'avez plus accès à votre compte, envoyez une demande de suppression par e-mail à :</p>
+  <p><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+  <p>Indiquez l'adresse e-mail associée à votre compte. Nous traiterons votre demande dans un délai de 30 jours.</p>
+
+  <hr>
+  <p><a href="privacy-policy.html">← Politique de confidentialité</a></p>
+</section>
+
+<!-- ══════════════ ENGLISH ══════════════ -->
+<section lang="en">
+  <h1>Delete My Account</h1>
+  <p class="subtitle">Bodycount App — Adrien Clamadieu</p>
+
+  <div class="callout">
+    <p>Deleting your Bodycount account is <strong>immediate and irreversible</strong>. All your data is permanently erased upon confirmation.</p>
+  </div>
+
+  <h2>How to delete your account from the app</h2>
+  <ol>
+    <li>Open the <strong>Bodycount</strong> app</li>
+    <li>Go to <strong>Settings</strong> (icon at the bottom right)</li>
+    <li>Tap <strong>"Delete my account"</strong></li>
+    <li>Confirm the deletion in the confirmation dialog</li>
+  </ol>
+  <p>Deletion is effective immediately. You will be signed out and all your data will be erased.</p>
+
+  <h2>Data deleted</h2>
+  <p>Account deletion results in the immediate and permanent erasure of:</p>
+  <ul>
+    <li>Your email address and username</li>
+    <li>Your entire encounter log (first names, dates, descriptions, ratings, measurements)</li>
+    <li>Your friendships and shared access permissions</li>
+    <li>Your push notification token</li>
+    <li>All your preferences and settings</li>
+  </ul>
+  <p>No personal data is retained after account deletion.</p>
+
+  <h2>Data not deleted</h2>
+  <p>No personally identifiable data is retained. Anonymised technical logs (without any entry content) may be retained by the hosting provider (Supabase) according to their own retention policy, with no link to your identity.</p>
+
+  <h2>Processing time</h2>
+  <p>Deletion is instantaneous from within the app. There is no processing delay or grace period.</p>
+
+  <h2>Can't access the app?</h2>
+  <p>If you no longer have access to your account, send a deletion request by email to:</p>
+  <p><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+  <p>Please include the email address associated with your account. We will process your request within 30 days.</p>
+
+  <hr>
+  <p><a href="privacy-policy.html">← Privacy Policy</a></p>
+</section>
+
+<script>
+  function switchLang(lang, el) {
+    document.querySelectorAll('section[lang]').forEach(s => s.classList.remove('visible'));
+    document.querySelector('section[lang="' + lang + '"]').classList.add('visible');
+    document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+    el.classList.add('active');
+  }
+</script>
+</body>
+</html>
