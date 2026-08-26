@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assistance — MyTeaBook</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #374151;
+      background: #fff;
+      line-height: 1.7;
+      padding: 2rem 1.25rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.75rem; color: #111827; margin-bottom: 0.25rem; }
+    .subtitle { color: #6b7280; font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; font-weight: 700; color: #111827; margin: 1.75rem 0 0.4rem; }
+    h3 { font-size: 0.98rem; font-weight: 600; color: #111827; margin: 1.25rem 0 0.2rem; }
+    p { margin-bottom: 0.75rem; }
+    a { color: #111827; }
+    ol, ul { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+    li { margin-bottom: 0.3rem; }
+    .lang-switch { display: flex; gap: 0.75rem; margin-bottom: 2rem; }
+    .lang-switch a {
+      font-size: 0.85rem;
+      padding: 0.3rem 0.9rem;
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #374151;
+    }
+    .lang-switch a.active { background: #111827; color: #fff; border-color: #111827; }
+    section[lang] { display: none; }
+    section[lang].visible { display: block; }
+    .callout {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 0.5rem;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .contact-mail { font-size: 1.05rem; font-weight: 600; }
+    hr { border: none; border-top: 1px solid #f3f4f6; margin: 2rem 0; }
+  </style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <a href="#" class="active" onclick="switchLang('fr', this); return false;">Français</a>
+  <a href="#" onclick="switchLang('en', this); return false;">English</a>
+  <a href="#" onclick="switchLang('es', this); return false;">Español</a>
+</div>
+
+<!-- ══════════════ FRANÇAIS ══════════════ -->
+<section lang="fr" class="visible">
+  <h1>Assistance</h1>
+  <p class="subtitle">Application MyTeaBook — Adrien Clamadieu</p>
+
+  <div class="callout">
+    <p>Une question, un bug, une demande liée à vos données ? Écrivez-nous :</p>
+    <p class="contact-mail"><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+    <p style="margin-bottom:0;">Réponse sous 48 heures ouvrées. Support disponible en français, anglais et espagnol.</p>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+
+  <h3>Je n'ai pas reçu l'e-mail de confirmation</h3>
+  <p>Vérifiez votre dossier spam ou courrier indésirable. L'envoi peut prendre quelques minutes. Si rien n'arrive, tentez une nouvelle inscription avec la même adresse, ou contactez-nous.</p>
+
+  <h3>J'ai oublié mon mot de passe</h3>
+  <p>Sur l'écran de connexion, appuyez sur « Mot de passe oublié » et saisissez votre adresse e-mail. Vous recevrez un lien de réinitialisation. Si vous avez fait plusieurs demandes d'affilée, un quota d'envoi peut bloquer temporairement l'e-mail : patientez une heure avant de réessayer.</p>
+
+  <h3>Comment ajouter un ami ?</h3>
+  <p>Trois moyens, tous depuis l'onglet Amis :</p>
+  <ul>
+    <li>Rechercher son pseudo unique (<code>@pseudo</code>) et lui envoyer une demande</li>
+    <li>Partager votre lien d'invitation</li>
+    <li>Scanner son QR code d'invitation avec l'appareil photo</li>
+  </ul>
+  <p>L'ajout n'est effectif qu'après acceptation par les deux parties.</p>
+
+  <h3>Que voient mes amis exactement ?</h3>
+  <p>Par défaut, uniquement votre <strong>nombre total d'entrées</strong>. Le détail de vos entrées reste privé.</p>
+  <p>Depuis les paramètres, vous pouvez activer le partage de vos <strong>moyennes</strong> (note, taille, durée) — ces réglages sont globaux et s'appliquent à tous vos amis.</p>
+  <p>Enfin, l'option <strong>« Accès complet »</strong>, activable individuellement depuis le profil d'un ami, lui donne un accès en lecture à toutes vos entrées. Elle est désactivée par défaut et révocable à tout moment.</p>
+
+  <h3>Je ne reçois pas les notifications</h3>
+  <p>Les notifications concernent les demandes d'amis et leurs acceptations. Vérifiez que vous les avez autorisées pour MyTeaBook dans les réglages de votre téléphone. Sur iOS : Réglages &rsaquo; MyTeaBook &rsaquo; Notifications.</p>
+
+  <h3>Comment fonctionne « Importer mes notes » ?</h3>
+  <p>Le texte que vous collez ou chargez est transmis à l'API Google Gemini pour en extraire automatiquement des entrées structurées. Ce texte n'est pas utilisé pour entraîner les modèles de Google, et seul le résultat structuré est enregistré dans votre compte. Le détail figure dans la <a href="privacy-policy.html">politique de confidentialité</a>.</p>
+
+  <h3>Comment exporter mes données ?</h3>
+  <p>Paramètres &rsaquo; « Exporter mes données ». Vous obtenez un fichier JSON contenant l'intégralité de votre compte, conformément à votre droit à la portabilité (RGPD).</p>
+
+  <h3>Comment supprimer mon compte ?</h3>
+  <p>Paramètres &rsaquo; « Supprimer mon compte ». La suppression est immédiate et irréversible. Voir la page dédiée : <a href="delete-account.html">Supprimer mon compte</a>.</p>
+
+  <h3>Mes données sont-elles sécurisées ?</h3>
+  <p>Vos entrées sont stockées sur des serveurs situés dans l'Union Européenne et protégées par des politiques d'isolation au niveau des lignes : personne d'autre que vous — et les amis à qui vous avez explicitement donné accès — ne peut les lire.</p>
+
+  <h3>Signaler un bug</h3>
+  <p>Écrivez-nous en précisant votre modèle de téléphone, la version du système et les étapes pour reproduire le problème. Cela nous aide à corriger plus vite.</p>
+
+  <hr>
+  <p><a href="privacy-policy.html">Politique de confidentialité</a> &nbsp;·&nbsp; <a href="delete-account.html">Supprimer mon compte</a></p>
+</section>
+
+<!-- ══════════════ ENGLISH ══════════════ -->
+<section lang="en">
+  <h1>Support</h1>
+  <p class="subtitle">MyTeaBook App — Adrien Clamadieu</p>
+
+  <div class="callout">
+    <p>A question, a bug, or a request about your data? Get in touch:</p>
+    <p class="contact-mail"><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+    <p style="margin-bottom:0;">We reply within 48 business hours. Support available in French, English and Spanish.</p>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <h3>I didn't receive the confirmation email</h3>
+  <p>Check your spam or junk folder. Delivery can take a few minutes. If nothing arrives, try signing up again with the same address, or contact us.</p>
+
+  <h3>I forgot my password</h3>
+  <p>On the sign-in screen, tap "Forgot password" and enter your email address. You will receive a reset link. If you have made several requests in a row, a sending quota may temporarily block the email — wait an hour before trying again.</p>
+
+  <h3>How do I add a friend?</h3>
+  <p>Three ways, all from the Friends tab:</p>
+  <ul>
+    <li>Search for their unique username (<code>@username</code>) and send a request</li>
+    <li>Share your invite link</li>
+    <li>Scan their invite QR code with the camera</li>
+  </ul>
+  <p>A friendship only takes effect once both parties have accepted.</p>
+
+  <h3>What exactly can my friends see?</h3>
+  <p>By default, only your <strong>total number of entries</strong>. The content of your entries stays private.</p>
+  <p>In settings you can enable sharing of your <strong>averages</strong> (rating, size, duration) — these switches are global and apply to all your friends.</p>
+  <p>Finally, the <strong>"Full access"</strong> option, enabled individually from a friend's profile, grants them read access to all your entries. It is off by default and can be revoked at any time.</p>
+
+  <h3>I'm not receiving notifications</h3>
+  <p>Notifications cover friend requests and their acceptance. Make sure you have allowed them for MyTeaBook in your phone settings. On iOS: Settings &rsaquo; MyTeaBook &rsaquo; Notifications.</p>
+
+  <h3>How does "Import my notes" work?</h3>
+  <p>The text you paste or upload is sent to the Google Gemini API to automatically extract structured entries. This text is not used to train Google's models, and only the structured result is saved to your account. Details are in the <a href="privacy-policy.html">privacy policy</a>.</p>
+
+  <h3>How do I export my data?</h3>
+  <p>Settings &rsaquo; "Export my data". You get a JSON file containing your entire account, in line with your right to data portability (GDPR).</p>
+
+  <h3>How do I delete my account?</h3>
+  <p>Settings &rsaquo; "Delete my account". Deletion is immediate and irreversible. See the dedicated page: <a href="delete-account.html">Delete my account</a>.</p>
+
+  <h3>Is my data secure?</h3>
+  <p>Your entries are stored on servers located in the European Union and protected by row-level isolation policies: nobody but you — and the friends you have explicitly granted access to — can read them.</p>
+
+  <h3>Reporting a bug</h3>
+  <p>Email us with your phone model, OS version and the steps to reproduce the problem. It helps us fix things faster.</p>
+
+  <hr>
+  <p><a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="delete-account.html">Delete my account</a></p>
+</section>
+
+<!-- ══════════════ ESPAÑOL ══════════════ -->
+<section lang="es">
+  <h1>Asistencia</h1>
+  <p class="subtitle">Aplicación MyTeaBook — Adrien Clamadieu</p>
+
+  <div class="callout">
+    <p>¿Una pregunta, un error o una solicitud sobre tus datos? Escríbenos:</p>
+    <p class="contact-mail"><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+    <p style="margin-bottom:0;">Respondemos en un plazo de 48 horas hábiles. Asistencia disponible en francés, inglés y español.</p>
+  </div>
+
+  <h2>Preguntas frecuentes</h2>
+
+  <h3>No he recibido el correo de confirmación</h3>
+  <p>Revisa tu carpeta de spam o correo no deseado. El envío puede tardar unos minutos. Si no llega nada, intenta registrarte de nuevo con la misma dirección o contáctanos.</p>
+
+  <h3>He olvidado mi contraseña</h3>
+  <p>En la pantalla de inicio de sesión, pulsa «He olvidado mi contraseña» e introduce tu correo electrónico. Recibirás un enlace de restablecimiento. Si has hecho varias solicitudes seguidas, una cuota de envío puede bloquear temporalmente el correo: espera una hora antes de volver a intentarlo.</p>
+
+  <h3>¿Cómo añado a un amigo?</h3>
+  <p>Tres formas, todas desde la pestaña Amigos:</p>
+  <ul>
+    <li>Buscar su nombre de usuario único (<code>@usuario</code>) y enviarle una solicitud</li>
+    <li>Compartir tu enlace de invitación</li>
+    <li>Escanear su código QR de invitación con la cámara</li>
+  </ul>
+  <p>La amistad solo se hace efectiva tras la aceptación de ambas partes.</p>
+
+  <h3>¿Qué ven exactamente mis amigos?</h3>
+  <p>Por defecto, únicamente tu <strong>número total de entradas</strong>. El contenido de tus entradas permanece privado.</p>
+  <p>Desde los ajustes puedes activar la compartición de tus <strong>promedios</strong> (nota, talla, duración): estos ajustes son globales y se aplican a todos tus amigos.</p>
+  <p>Por último, la opción <strong>«Acceso completo»</strong>, que se activa individualmente desde el perfil de un amigo, le concede acceso de lectura a todas tus entradas. Está desactivada por defecto y es revocable en cualquier momento.</p>
+
+  <h3>No recibo las notificaciones</h3>
+  <p>Las notificaciones se refieren a las solicitudes de amistad y su aceptación. Comprueba que las has autorizado para MyTeaBook en los ajustes de tu teléfono. En iOS: Ajustes &rsaquo; MyTeaBook &rsaquo; Notificaciones.</p>
+
+  <h3>¿Cómo funciona «Importar mis notas»?</h3>
+  <p>El texto que pegas o cargas se envía a la API de Google Gemini para extraer automáticamente entradas estructuradas. Ese texto no se utiliza para entrenar los modelos de Google, y solo el resultado estructurado se guarda en tu cuenta. Los detalles están en la <a href="privacy-policy.html">política de privacidad</a>.</p>
+
+  <h3>¿Cómo exporto mis datos?</h3>
+  <p>Ajustes &rsaquo; «Exportar mis datos». Obtendrás un archivo JSON con la totalidad de tu cuenta, conforme a tu derecho a la portabilidad (RGPD).</p>
+
+  <h3>¿Cómo elimino mi cuenta?</h3>
+  <p>Ajustes &rsaquo; «Eliminar mi cuenta». La eliminación es inmediata e irreversible. Consulta la página dedicada: <a href="delete-account.html">Eliminar mi cuenta</a>.</p>
+
+  <h3>¿Están seguros mis datos?</h3>
+  <p>Tus entradas se almacenan en servidores situados en la Unión Europea y están protegidas por políticas de aislamiento a nivel de fila: nadie salvo tú — y los amigos a los que hayas dado acceso explícitamente — puede leerlas.</p>
+
+  <h3>Informar de un error</h3>
+  <p>Escríbenos indicando el modelo de tu teléfono, la versión del sistema y los pasos para reproducir el problema. Nos ayuda a corregirlo más rápido.</p>
+
+  <hr>
+  <p><a href="privacy-policy.html">Política de privacidad</a> &nbsp;·&nbsp; <a href="delete-account.html">Eliminar mi cuenta</a></p>
+</section>
+
+<script>
+  function switchLang(lang, el) {
+    document.querySelectorAll('section[lang]').forEach(s => s.classList.remove('visible'));
+    document.querySelector('section[lang="' + lang + '"]').classList.add('visible');
+    document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+    el.classList.add('active');
+  }
+</script>
+</body>
+</html>

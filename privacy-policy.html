@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Politique de confidentialité — Bodycount</title>
+  <title>Politique de confidentialité — MyTeaBook</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -20,6 +20,8 @@
     h2 { font-size: 1.1rem; font-weight: 700; color: #111827; margin: 1.75rem 0 0.4rem; }
     p { margin-bottom: 0.75rem; }
     a { color: #111827; }
+    ul, ol { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+    li { margin-bottom: 0.3rem; }
     .lang-switch { display: flex; gap: 0.75rem; margin-bottom: 2rem; }
     .lang-switch a {
       font-size: 0.85rem;
@@ -40,15 +42,16 @@
 <div class="lang-switch">
   <a href="#" class="active" onclick="switchLang('fr', this); return false;">Français</a>
   <a href="#" onclick="switchLang('en', this); return false;">English</a>
+  <a href="#" onclick="switchLang('es', this); return false;">Español</a>
 </div>
 
 <!-- ══════════════ FRANÇAIS ══════════════ -->
 <section lang="fr" class="visible">
   <h1>Politique de confidentialité</h1>
-  <p class="subtitle">Dernière mise à jour : juin 2026</p>
+  <p class="subtitle">Dernière mise à jour : août 2026</p>
 
   <h2>Responsable du traitement</h2>
-  <p>Bodycount<br>
+  <p>MyTeaBook<br>
   Contact : <a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
 
   <h2>Hébergeur</h2>
@@ -58,9 +61,9 @@
 
   <h2>Données collectées</h2>
   <p>Nous collectons les données suivantes :</p>
-  <ul style="margin-left:1.5rem; margin-bottom:0.75rem;">
+  <ul>
     <li>Adresse e-mail et pseudo</li>
-    <li>Historique de rencontres : prénoms, dates, descriptions, notes, tailles, orgasme</li>
+    <li>Historique de rencontres : prénoms, dates, descriptions, notes, tailles, durées, orgasme</li>
     <li>Token de notification push (si autorisé)</li>
     <li>Langue et préférences d'affichage</li>
   </ul>
@@ -68,7 +71,7 @@
 
   <h2>Finalité du traitement</h2>
   <p>Les données sont utilisées exclusivement pour :</p>
-  <ul style="margin-left:1.5rem; margin-bottom:0.75rem;">
+  <ul>
     <li>Le fonctionnement de votre bloc-notes privé</li>
     <li>Le partage d'agrégats statistiques avec vos amis inscrits</li>
     <li>L'envoi de notifications push liées aux demandes d'amis</li>
@@ -80,27 +83,33 @@
 
   <h2>Vos droits (RGPD)</h2>
   <p>Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants :</p>
-  <ul style="margin-left:1.5rem; margin-bottom:0.75rem;">
-    <li><strong>Accès & portabilité</strong> : utilisez « Exporter mes données » dans les paramètres de l'app</li>
+  <ul>
+    <li><strong>Accès &amp; portabilité</strong> : utilisez « Exporter mes données » dans les paramètres de l'app</li>
     <li><strong>Effacement</strong> : utilisez « Supprimer mon compte » dans les paramètres (suppression en cascade immédiate)</li>
-    <li><strong>Rectification & opposition</strong> : contactez-nous à l'adresse ci-dessous</li>
+    <li><strong>Rectification &amp; opposition</strong> : contactez-nous à l'adresse ci-dessous</li>
   </ul>
   <p>Vous pouvez également introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
+
+  <h2>Traitement IA — import de notes</h2>
+  <p>Lorsque vous utilisez la fonctionnalité « Importer mes notes », le texte collé ou chargé est transmis à l'API Google Gemini (Google LLC, États-Unis) pour extraction automatique des données de rencontres. Ce texte n'est pas utilisé par Google pour entraîner ses modèles (usage API non-tuning). Seul le résultat structuré est ensuite stocké dans votre compte MyTeaBook.</p>
 
   <h2>Sécurité</h2>
   <p>Les données sont protégées par des politiques de sécurité au niveau des lignes (Row Level Security) sur l'ensemble des tables. Seule la clé anonyme Supabase est utilisée côté application ; la clé de service n'est jamais exposée côté client.</p>
 
   <h2>Contact</h2>
   <p><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+
+  <hr>
+  <p><a href="support.html">Assistance</a> &nbsp;·&nbsp; <a href="delete-account.html">Supprimer mon compte</a></p>
 </section>
 
 <!-- ══════════════ ENGLISH ══════════════ -->
 <section lang="en">
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Last updated: June 2026</p>
+  <p class="subtitle">Last updated: August 2026</p>
 
   <h2>Data Controller</h2>
-  <p>Bodycount<br>
+  <p>MyTeaBook<br>
   Contact: <a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
 
   <h2>Hosting</h2>
@@ -110,9 +119,9 @@
 
   <h2>Data Collected</h2>
   <p>We collect the following data:</p>
-  <ul style="margin-left:1.5rem; margin-bottom:0.75rem;">
+  <ul>
     <li>Email address and username</li>
-    <li>Encounter log: first names, dates, descriptions, ratings, body measurements, orgasm</li>
+    <li>Encounter log: first names, dates, descriptions, ratings, body measurements, durations, orgasm</li>
     <li>Push notification token (if authorized)</li>
     <li>Language and display preferences</li>
   </ul>
@@ -120,7 +129,7 @@
 
   <h2>Purpose</h2>
   <p>Data is used exclusively for:</p>
-  <ul style="margin-left:1.5rem; margin-bottom:0.75rem;">
+  <ul>
     <li>Running your private log</li>
     <li>Sharing aggregate statistics with your registered friends</li>
     <li>Sending push notifications related to friend requests</li>
@@ -132,18 +141,82 @@
 
   <h2>Your Rights (GDPR)</h2>
   <p>Under the General Data Protection Regulation (GDPR), you have the following rights:</p>
-  <ul style="margin-left:1.5rem; margin-bottom:0.75rem;">
-    <li><strong>Access & portability</strong>: use "Export my data" in the app settings</li>
+  <ul>
+    <li><strong>Access &amp; portability</strong>: use "Export my data" in the app settings</li>
     <li><strong>Erasure</strong>: use "Delete my account" in settings (immediate cascade deletion)</li>
-    <li><strong>Rectification & objection</strong>: contact us at the address below</li>
+    <li><strong>Rectification &amp; objection</strong>: contact us at the address below</li>
   </ul>
   <p>You may also lodge a complaint with your local data protection authority.</p>
+
+  <h2>AI Processing — notes import</h2>
+  <p>When you use the "Import my notes" feature, the text you paste or upload is sent to the Google Gemini API (Google LLC, USA) for automated extraction of encounter data. This text is not used by Google to train its models (non-tuning API usage). Only the structured result is then stored in your MyTeaBook account.</p>
 
   <h2>Security</h2>
   <p>Data is protected by Row Level Security policies on all database tables. Only the Supabase anonymous key is used client-side; the service key is never exposed to the client.</p>
 
   <h2>Contact</h2>
   <p><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+
+  <hr>
+  <p><a href="support.html">Support</a> &nbsp;·&nbsp; <a href="delete-account.html">Delete my account</a></p>
+</section>
+
+<!-- ══════════════ ESPAÑOL ══════════════ -->
+<section lang="es">
+  <h1>Política de privacidad</h1>
+  <p class="subtitle">Última actualización: agosto de 2026</p>
+
+  <h2>Responsable del tratamiento</h2>
+  <p>MyTeaBook<br>
+  Contacto: <a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+
+  <h2>Proveedor de alojamiento</h2>
+  <p>Supabase Inc., 970 Toa Payoh North, Singapur.<br>
+  Los datos se almacenan en servidores situados en la Unión Europea (región <code>eu-west</code>).
+  Supabase puede estar sujeta a solicitudes de acceso a datos por parte de las autoridades estadounidenses (CLOUD Act).</p>
+
+  <h2>Datos recopilados</h2>
+  <p>Recopilamos los siguientes datos:</p>
+  <ul>
+    <li>Dirección de correo electrónico y nombre de usuario</li>
+    <li>Historial de encuentros: nombres, fechas, descripciones, notas, tallas, duraciones, orgasmo</li>
+    <li>Token de notificación push (si está autorizado)</li>
+    <li>Idioma y preferencias de visualización</li>
+  </ul>
+  <p>No se recopilan datos de ubicación ni contactos telefónicos.</p>
+
+  <h2>Finalidad</h2>
+  <p>Los datos se utilizan exclusivamente para:</p>
+  <ul>
+    <li>El funcionamiento de tu cuaderno privado</li>
+    <li>Compartir agregados estadísticos con tus amigos registrados</li>
+    <li>Enviar notificaciones push relacionadas con solicitudes de amistad</li>
+  </ul>
+  <p>Ningún dato se vende ni se comparte con terceros con fines publicitarios.</p>
+
+  <h2>Duración de conservación</h2>
+  <p>Tus datos se conservan mientras tu cuenta esté activa. Se eliminan íntegramente al borrar tu cuenta.</p>
+
+  <h2>Tus derechos (RGPD)</h2>
+  <p>De conformidad con el Reglamento General de Protección de Datos (RGPD), tienes los siguientes derechos:</p>
+  <ul>
+    <li><strong>Acceso y portabilidad</strong>: usa «Exportar mis datos» en los ajustes de la app</li>
+    <li><strong>Supresión</strong>: usa «Eliminar mi cuenta» en los ajustes (eliminación en cascada inmediata)</li>
+    <li><strong>Rectificación y oposición</strong>: contáctanos en la dirección indicada</li>
+  </ul>
+  <p>También puedes presentar una reclamación ante tu autoridad de protección de datos local.</p>
+
+  <h2>Tratamiento IA — importación de notas</h2>
+  <p>Cuando usas «Importar mis notas», el texto pegado o cargado se envía a la API Google Gemini (Google LLC, EE. UU.) para extracción automática de datos de encuentros. Este texto no se utiliza para entrenar los modelos de Google (uso API sin ajuste fino). Solo el resultado estructurado se almacena en tu cuenta MyTeaBook.</p>
+
+  <h2>Seguridad</h2>
+  <p>Los datos están protegidos mediante políticas de seguridad a nivel de fila (Row Level Security) en todas las tablas. Solo se utiliza la clave anónima de Supabase en el lado del cliente; la clave de servicio nunca se expone al cliente.</p>
+
+  <h2>Contacto</h2>
+  <p><a href="mailto:contact@myteabook.com">contact@myteabook.com</a></p>
+
+  <hr>
+  <p><a href="support.html">Asistencia</a> &nbsp;·&nbsp; <a href="delete-account.html">Eliminar mi cuenta</a></p>
 </section>
 
 <script>
